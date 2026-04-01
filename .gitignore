@@ -1,0 +1,39 @@
+# Ignore all audio files in the songs folder
+songs/*.m4a
+songs/*.mp3
+songs/*.wav
+songs/*.flac
+songs/*.ogg
+songs/*.aac
+songs/*.wma
+
+# macOS system files
+.DS_Store
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+
+# Output directories (generated files)
+separated/
+*.zip
+
+# Large model files
+*.pt
+*.pth
+*.ckpt
+models/
